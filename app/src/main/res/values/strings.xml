@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Hoor</string>
+    <string name="companion_name">Hoor</string>
+    <string name="companion_offline_badge">100% Offline · v7 Engine</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_flows">Flows</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_bank">Bank</string>
+    <string name="cd_companion_avatar">Hoor companion avatar</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_time_override">Override time of day</string>
+    <string name="cd_clear_chat">Clear conversation</string>
+    <string name="cd_exit_scenario">Exit active scenario</string>
+    <string name="cd_start_scenario">Start scenario</string>
+    <string name="cd_forget_memory">Forget all memory slots</string>
+    <string name="cd_import_json">Import JSON shard</string>
+    <string name="cd_export_json">Export JSON bank</string>
+    <string name="cd_delete_shard">Delete shard</string>
+    <string name="cd_reset_history">Reset no-repeat history</string>
+    <string name="cd_emoji_drawer">Toggle quick emoji bar</string>
+    <string name="cd_more_options">Chat appearance and options</string>
+    <string name="cd_chat_appearance">Customize in-chat appearance</string>
+    <string name="welcome_subtitle">100% Offline Rule-Based Companion &amp; Spoken English Coach</string>
+    <string name="menu_about_help">About &amp; Help</string>
+</resources>

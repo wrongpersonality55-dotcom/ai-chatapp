@@ -1,0 +1,6 @@
+{
+  "name": "Hoor",
+  "description": "100% offline rule-based WhatsApp-style companion chatbot featuring fixed persona Hoor, in-chat themes & wallpapers, English & Roman Urdu fuzzy matching, courage/philosophy/slice-of-life packs, mood context, mini scenarios, local memory, and JSON shards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "app": "Hoor",
+  "shard": "gentle_english_coach_v1",
+  "description": "Offline bilingual spoken English coach lessons from greetings to short roleplays.",
+  "levels": [
+    {
+      "level": "GREETINGS_SURVIVAL",
+      "lessons": [
+        {
+          "id": "gs_1",
+          "promptEn": "Try a warm greeting: \"How's your day going so far?\"",
+          "romanUrduHint": "Aaj ka din kaisa ja raha hai?",
+          "targetPhrase": "How's your day going so far?",
+          "frameNote": "Soft check-in — warmer than \"how are you?\"."
+        },
+        {
+          "id": "gs_2",
+          "promptEn": "Ask someone to slow down kindly: \"Could you say that a little slower?\"",
+          "romanUrduHint": "Thora aahista bol sakte hain?",
+          "targetPhrase": "Could you say that a little slower?",
+          "frameNote": "Polite survival phrase — zero awkwardness."
+        },
+        {
+          "id": "gs_3",
+          "promptEn": "Say you're heading out warmly: \"I'll catch up with you later.\"",
+          "romanUrduHint": "Baad mein baat karte hain.",
+          "targetPhrase": "I'll catch up with you later.",
+          "frameNote": "Natural spoken goodbye with friends."
+        },
+        {
+          "id": "gs_4",
+          "promptEn": "Check if someone's free: \"Got a minute to talk?\"",
+          "romanUrduHint": "Baat karne ke liye thora waqt hai?",
+          "targetPhrase": "Got a minute to talk?",
+          "frameNote": "Short, casual, easy to remember."
+        },
+        {
+          "id": "gs_5",
+          "promptEn": "Accept help warmly: \"That means a lot, thank you.\"",
+          "romanUrduHint": "Bohot shukriya, ye mere liye bohat maayne rakhta hai.",
+          "targetPhrase": "That means a lot, thank you.",
+          "frameNote": "Adds real warmth beyond a plain \"thanks\"."
+        }
+      ]
+    },
+    {
+      "level": "DAILY_MICRO",
+      "lessons": [
+        {
+          "id": "dm_1",
+          "promptEn": "Share low energy softly: \"I'm running on low battery today.\"",
+          "romanUrduHint": "Aaj bilkul energy nahi hai / thaka hua hoon.",
+          "targetPhrase": "I'm running on low battery today.",
+          "frameNote": "Fun, relatable spoken micro-sentence."
+        },
+        {
+          "id": "dm_2",
+          "promptEn": "Talk about chai or a break: \"Let's take a quick five-minute breather.\"",
+          "romanUrduHint": "Paanch minute ki chhoti break lete hain.",
+          "targetPhrase": "Let's take a quick five-minute breather.",
+          "frameNote": "\"Breather\" sounds super natural for a short pause."
+        },
+        {
+          "id": "dm_3",
+          "promptEn": "Say you slept poorly: \"I barely got any sleep last night.\"",
+          "romanUrduHint": "Kal raat neend bilkul nahi aayi.",
+          "targetPhrase": "I barely got any sleep last night.",
+          "frameNote": "\"Barely\" means almost none — crisp everyday word."
+        },
+        {
+          "id": "dm_4",
+          "promptEn": "Express gentle happiness: \"That honestly made my day.\"",
+          "romanUrduHint": "Is baat se mera din ban gaya.",
+          "targetPhrase": "That honestly made my day.",
+          "frameNote": "Warm, effortless way to share joy."
+        },
+        {
+          "id": "dm_5",
+          "promptEn": "Wrap up a long task: \"I'm finally done for the day.\"",
+          "romanUrduHint": "Aaj ka kaam aakhirkaar khatam hua.",
+          "targetPhrase": "I'm finally done for the day.",
+          "frameNote": "Clean nightly sign-off phrase."
+        }
+      ]
+    },
+    {
+      "level": "FRAME_SWAPS",
+      "lessons": [
+        {
+          "id": "fs_1",
+          "promptEn": "Swap the blank: \"I'm a bit ___ today.\" (tired / quiet / hopeful)",
+          "romanUrduHint": "Aaj main thora ___ hoon.",
+          "targetPhrase": "I'm a bit tired today.",
+          "frameNote": "One frame covers 20+ moods naturally."
+        },
+        {
+          "id": "fs_2",
+          "promptEn": "Swap the blank: \"I feel like ___ right now.\" (warm chai / a walk / resting)",
+          "romanUrduHint": "Abhi mera dil ___ ka kar raha hai.",
+          "targetPhrase": "I feel like warm chai right now.",
+          "frameNote": "\"Feel like + noun/verb-ing\" sounds effortlessly fluent."
+        },
+        {
+          "id": "fs_3",
+          "promptEn": "Swap the blank: \"To be honest, I'm struggling with ___.\"",
+          "romanUrduHint": "Sach kahun to mujhe ___ mein mushkil ho rahi hai.",
+          "targetPhrase": "To be honest, I'm struggling with focus.",
+          "frameNote": "Honest, grounded way to open up."
+        },
+        {
+          "id": "fs_4",
+          "promptEn": "Swap the blank: \"I'm really looking forward to ___.\"",
+          "romanUrduHint": "Mujhe ___ ka bohat intezaar hai.",
+          "targetPhrase": "I'm really looking forward to the weekend.",
+          "frameNote": "Great for positive plans & anticipation."
+        },
+        {
+          "id": "fs_5",
+          "promptEn": "Swap the blank: \"Thanks for helping me with ___.\"",
+          "romanUrduHint": "___ mein madad karne ka shukriya.",
+          "targetPhrase": "Thanks for helping me with my project.",
+          "frameNote": "Specific gratitude lands warmer."
+        }
+      ]
+    },
+    {
+      "level": "ROMAN_URDU_BRIDGES",
+      "lessons": [
+        {
+          "id": "ub_1",
+          "promptEn": "Bridge this phrase into English: \"aj dil bohat bhari hai\"",
+          "romanUrduHint": "Try saying it gently in English — or type it in Roman Urdu to see the bridge.",
+          "targetPhrase": "My heart feels really heavy today.",
+          "frameNote": "Simple, emotional, and faithful to the Urdu feeling."
+        },
+        {
+          "id": "ub_2",
+          "promptEn": "Bridge this phrase into English: \"mujhe samajh nahi aa raha\"",
+          "romanUrduHint": "Say what you'd tell a close friend when confused.",
+          "targetPhrase": "I can't quite figure this out.",
+          "frameNote": "More natural than \"I am not understanding\"."
+        },
+        {
+          "id": "ub_3",
+          "promptEn": "Bridge this phrase into English: \"chalo chai peete hain\"",
+          "romanUrduHint": "Invite someone warmly for tea.",
+          "targetPhrase": "Let's grab some chai.",
+          "frameNote": "\"Grab\" makes everyday invites relaxed."
+        },
+        {
+          "id": "ub_4",
+          "promptEn": "Bridge this phrase into English: \"tumhari yaad aa rahi hai\"",
+          "romanUrduHint": "Keep it soft and heartfelt.",
+          "targetPhrase": "I've been missing you.",
+          "frameNote": "\"I've been missing you\" feels warmer than plain \"I miss you\"."
+        },
+        {
+          "id": "ub_5",
+          "promptEn": "Bridge this phrase into English: \"baad mein baat karte hain\"",
+          "romanUrduHint": "Polite, relaxed pause in a conversation.",
+          "targetPhrase": "Let's talk a little later.",
+          "frameNote": "Short and friendly for texting."
+        }
+      ]
+    },
+    {
+      "level": "SHORT_ROLEPLAYS",
+      "lessons": [
+        {
+          "id": "rp_1",
+          "promptEn": "Roleplay (Chai Stall): \"I'll grab two cups of chai — how do you take yours?\"",
+          "romanUrduHint": "Reply naturally with how you like your chai (less sugar, strong, elaichi).",
+          "targetPhrase": "Strong with a little less sugar, please.",
+          "frameNote": "Notice how short real cafe talk is!"
+        },
+        {
+          "id": "rp_2",
+          "promptEn": "Roleplay (Checking In): \"Hey, you looked quiet today. Everything alright?\"",
+          "romanUrduHint": "Answer warmly without over-explaining.",
+          "targetPhrase": "Just a long day, thanks for asking.",
+          "frameNote": "Natural balance of honesty and warmth."
+        },
+        {
+          "id": "rp_3",
+          "promptEn": "Roleplay (Project Support): \"You've got this — what's your first tiny step?\"",
+          "romanUrduHint": "Name one small step you'll try today.",
+          "targetPhrase": "I'll start with one small piece tonight.",
+          "frameNote": "Clear spoken English for goals."
+        },
+        {
+          "id": "rp_4",
+          "promptEn": "Roleplay (Late Night): \"Still awake? Tell me one calm thing about your day.\"",
+          "romanUrduHint": "Share one quiet good moment.",
+          "targetPhrase": "The evening breeze felt really peaceful.",
+          "frameNote": "Gentle descriptive English."
+        },
+        {
+          "id": "rp_5",
+          "promptEn": "Roleplay (Compliment): \"You really made that look easy!\"",
+          "romanUrduHint": "Accept the compliment without shrinking yourself.",
+          "targetPhrase": "I appreciate that — I worked hard on it.",
+          "frameNote": "Confident, humble spoken reply."
+        }
+      ]
+    }
+  ]
+}
